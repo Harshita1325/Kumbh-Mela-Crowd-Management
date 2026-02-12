@@ -1,4 +1,4 @@
-# 🕉️ Kumbh Mela Crowd Management System
+#  Kumbh Mela Crowd Management System
 
 <div align="center">
 
@@ -9,7 +9,7 @@
 
 **A cutting-edge AI-powered crowd management system for the world's largest religious gathering**
 
-**🆕 Now monitoring ALL 4 sacred Kumbh Mela locations: Prayagraj • Haridwar • Nashik • Ujjain**
+** Now monitoring ALL 4 sacred Kumbh Mela locations: Prayagraj • Haridwar • Nashik • Ujjain**
 
 [Features](#-features) • [Tech Stack](#-tech-stack) • [Installation](#-installation) • [Usage](#-usage) • [API](#-api-documentation)
 
@@ -17,26 +17,11 @@
 
 ---
 
-## 🌟 Overview
+##  Overview
 
 The Kumbh Mela Crowd Management System is a comprehensive full-stack application designed to ensure safety and efficient crowd management for millions of pilgrims across **all four sacred locations** where the Kumbh Mela rotates every 12 years. Built with modern technologies including React, Node.js, AI/ML models (YOLO), and real-time WebSocket communication.
 
-### 🎯 Key Highlights
-
-- 🗺️ **Real-time Crowd Heatmap** - Live visualization across all 4 sacred locations
-- 🛣️ **AI-Powered Safe Routes** - Location-specific route planning for each city
-- 🚨 **Emergency Alert System** - Instant notifications for critical situations
-- 📊 **Crowd Prediction** - ML-based forecasting for better planning
-- 📹 **Live Video Feed** - YOLO-powered people detection and counting
-- 📍 **Multi-Location Support** - Prayagraj, Haridwar, Nashik, and Ujjain
-- 🎨 **Beautiful UI/UX** - Modern, responsive design with Kumbh Mela theme
-
----
-
-## ✨ Features
-
-### 1. Live Crowd Heatmap 🗺️
-
+### 1. Live Crowd Heatmap 
 - **Multi-location monitoring** across all 4 sacred Kumbh Mela sites
 - **Real-time density visualization** using interactive maps
 - Color-coded zones (Green → Yellow → Red → Critical)
@@ -45,7 +30,7 @@ The Kumbh Mela Crowd Management System is a comprehensive full-stack application
 - Historical crowd data tracking
 - **Technologies**: React Leaflet, OpenStreetMap
 
-### 2. Safe Route Planner 🛣️
+### 2. Safe Route Planner 
 
 - AI-powered route suggestions
 - Avoid crowded areas automatically
@@ -54,7 +39,7 @@ The Kumbh Mela Crowd Management System is a comprehensive full-stack application
 - Visual route display on interactive map
 - **Technologies**: Leaflet.js, custom routing algorithm
 
-### 3. Emergency Alert System 🚨
+### 3. Emergency Alert System 
 
 - Real-time alert notifications
 - Priority-based alert types (Critical, Warning, Info)
@@ -63,7 +48,7 @@ The Kumbh Mela Crowd Management System is a comprehensive full-stack application
 - Alert history tracking
 - **Technologies**: Socket.io, React Toastify
 
-### 4. Crowd Prediction & Analytics 📊
+### 4. Crowd Prediction & Analytics 
 
 - AI/ML-based crowd forecasting
 - 24h, 48h, and 7-day predictions
@@ -73,7 +58,7 @@ The Kumbh Mela Crowd Management System is a comprehensive full-stack application
 - Interactive visualizations
 - **Technologies**: Chart.js, custom ML integration
 
-### 5. Live Video Feed with AI Detection 📹
+### 5. Live Video Feed with AI Detection 
 
 - Real-time YOLO-based people detection
 - Bounding box visualization
@@ -82,7 +67,7 @@ The Kumbh Mela Crowd Management System is a comprehensive full-stack application
 - Multiple camera feeds support
 - **Technologies**: YOLOv8, Canvas API, WebSockets
 
-### 6. Beautiful Dashboard 📱
+### 6. Beautiful Dashboard 
 
 - Real-time statistics
 - Quick insights and metrics
@@ -92,7 +77,7 @@ The Kumbh Mela Crowd Management System is a comprehensive full-stack application
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 ```
@@ -125,7 +110,7 @@ TensorFlow/PyTorch  - Deep Learning
 
 ---
 
-## 📦 Installation
+##  Installation
 
 ### Prerequisites
 
@@ -340,55 +325,6 @@ White: #FFFFFF    /* Purity and peace */
 Green: #138808    /* Spiritual growth */
 ```
 
-### Animations
-
-- ✨ Framer Motion for smooth page transitions
-- 🌊 Floating elements on hero section
-- 💫 Pulse animations for live indicators
-- 🎭 Hover effects on interactive elements
-
-### Responsive Design
-
-- 📱 Mobile-first approach
-- 💻 Tablet and desktop optimized
-- 🖥️ Ultra-wide screen support
-
----
-
-## 🔐 Security Features
-
-- ✅ CORS protection
-- ✅ Input validation
-- ✅ Environment variable protection
-- ✅ Rate limiting (recommended for production)
-- ✅ Error handling and logging
-
----
-
-## 🧪 Testing
-
-```bash
-# Run frontend tests
-cd client
-npm test
-
-# Run backend tests
-cd server
-npm test
-```
-
----
-
-## 📊 Performance
-
-- ⚡ React lazy loading for components
-- 🚀 Code splitting for optimized bundles
-- 💾 Efficient state management
-- 📡 WebSocket for real-time updates
-- 🎯 Optimized API calls
-
----
-
 ## 🌐 Deployment
 
 ### Frontend (Vercel/Netlify)
@@ -419,93 +355,4 @@ ML_MODEL_ENDPOINT=https://your-ml-api.com
 
 ---
 
-## 🤝 Contributing
 
-Contributions are welcome! Please follow these steps:
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
----
-
-## 📝 Future Enhancements
-
-- [ ] Integration with actual YOLO model API
-- [ ] Mobile app (React Native)
-- [ ] Admin dashboard for authorities
-- [ ] SMS/WhatsApp alert integration
-- [ ] Multi-language support
-- [ ] Offline mode with PWA
-- [ ] Historical data analytics
-- [ ] Weather integration
-- [ ] Traffic flow optimization
-- [ ] 3D crowd visualization
-
----
-
-## 🐛 Troubleshooting
-
-### Common Issues
-
-**Issue**: Cannot connect to WebSocket
-```bash
-# Check if backend is running
-npm run server
-# Verify port 5000 is available
-```
-
-**Issue**: Map not loading
-```bash
-# Check internet connection
-# Verify Leaflet CSS is imported
-# Check browser console for errors
-```
-
-**Issue**: Dependencies installation fails
-```bash
-# Clear npm cache
-npm cache clean --force
-# Delete node_modules and reinstall
-rm -rf node_modules package-lock.json
-npm install
-```
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 👥 Team
-
-Created with ❤️ for Kumbh Mela 2025
-
----
-
-## 📞 Support
-
-For support, email support@kumbhmela.com or join our Slack channel.
-
----
-
-## 🙏 Acknowledgments
-
-- OpenStreetMap for map data
-- Ultralytics for YOLO models
-- React and Node.js communities
-- All contributors and supporters
-
----
-
-<div align="center">
-
-**⭐ Star this repo if you find it helpful! ⭐**
-
-Made with 🕉️ for the safety of millions
-
-</div>
